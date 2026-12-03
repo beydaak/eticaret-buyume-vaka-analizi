@@ -284,11 +284,3 @@ Eylül–Ekim'de panel dönüşümü ile net sipariş neredeyse bire bir örtü�
     └── ekran-goruntuleri/        # Sansürlü panel ekran görüntüleri
 ```
 
-## 🚀 Canlı Yayına Alma (GitHub Pages)
-1. Bu depoyu GitHub'a yükleyin.
-2. **Settings → Pages → Branch: `main` / `root`** seçip kaydedin.
-3. Birkaç dakika içinde sunum [beydaak.github.io/eticaret-buyume-vaka-analizi](https://beydaak.github.io/eticaret-buyume-vaka-analizi/) adresinde yayında olur.
-
----
-
-*Bu vaka analizi, gerçek bir D2C E-Ticaret Platformu'ndaki çalışmanın anonimleştirilmiş özetidir. Ekran görüntüleri ve rakamlar paylaşım öncesi sansürlenmiştir.*
