@@ -130,6 +130,7 @@ Setler pazaryerlerinde bulunmadığı için doğrudan fiyat karşılaştırması
 Kurumsal E-Ticaret Altyapısı (ERP/CMS) üzerinde marka sayfası için yeni şablon ve navigasyon şeması tasarladım ve Yazılım/Altyapı Ekibi, Grafik Tasarım Ekibi ve SEO tarafını aynı brifte buluşturdum:
 - **Üst kısım, "İhtiyaca Göre":** 6 set için podyum yapısı ve 6 ayrı set açılış sayfası (landing page).
 - **Alt kısım, "Ürün Bileşimine Göre":** 5 aktif içerik bazlı filtre (etken madde ve cilt endişesine göre hızlı ürün bulma).
+- **Dönüşüm odaklı site tasarımı ve UX:** Marka sayfasının yeni tasarımı, set podyumları, filtreler ve sadeleştirilmiş gezinme ile kullanıcının doğru ürüne daha az tıklamayla ulaşmasını hedefledim. Amaç, reklam ve organik trafikten gelen ziyaretçinin satın almaya dönüşme oranını artırmaktı.
 
 <!-- EKRAN GÖRÜNTÜSÜ: Yeni marka sayfası şablonu / navigasyon şeması -->
 ![Yeni marka sayfası ve navigasyon şeması](assets/ekran-goruntuleri/05-sayfa-sablonu.png)
@@ -137,7 +138,8 @@ Kurumsal E-Ticaret Altyapısı (ERP/CMS) üzerinde marka sayfası için yeni şa
 
 ### 🔎 Teknik SEO ve GEO (Yapay Zeka Görünürlüğü)
 - Rutin odaklı **2 blog içeriği** (4 ve 15 Eylül 2026) yayına alındı: "40 yaş sonrası kırışıklık bakımı" ve "cilt ihtiyacına göre doğru rutin".
-- **40 ürün sayfasına** kullanıcıyı yönlendiren rutin şablonları, **JSON-LD şema işaretlemesi**, **SSS (FAQ) blokları**, iç linkleme ve meta açıklamalar eklendi; kategori metni yeniden yazıldı.
+- **40 ürün sayfasına** kullanıcıyı yönlendiren rutin şablonları, **JSON-LD şema işaretlemesi**, **SSS (FAQ) blokları** ve iç linkleme eklendi; kategori metni yeniden yazıldı.
+- Ürün ve kategori sayfalarının **meta başlık ve meta açıklamalarının büyük bölümünü bizzat yazdım**; her açıklamayı aranma hacmi yüksek kelimelere ve cilt endişesine göre kurguladım.
 - SSS ve şema yapısı, ChatGPT gibi yapay zeka asistanlarının ürün önerilerinde yapılandırılmış ve alıntılanabilir içerik sunacak şekilde kurgulandı.
 
 | Organik metrik (marka sorguları) | Önce | Sonra | Değişim |
@@ -165,7 +167,8 @@ Ajansa tek bir yazılı brifle kampanyanın tüm çerçevesini verdim:
 
 ### 🎬 Sosyal Medya, Operasyon ve Müşteri Deneyimi
 - Sosyal medya ekibine, setlerin doğru uygulama sırasını ve dokularını gösteren **eğitici Reels videosu** brifi verdim; blog içeriklerinin hikaye ve bio link yönlendirmelerinde kullanılmasını sağladım.
-- Video çekimi için ürün gönderimini ve kampanya dönemindeki stok/gönderim hazırlığını depo ve operasyon tarafıyla koordine ettim.
+- Video çekimi için ürün gönderimini ve kampanya dönemindeki stok/gönderim hazırlığını depo ekibiyle doğrudan yazışarak koordine ettim.
+- *Depo yazışmaları ve hazırlanan Reels videosu marka adını açıkça gösterdiği için gizlilik gereği bu dokümana eklenmemiştir.*
 - Müşteri Deneyimi Ekibi ile müşteri sorularına hızlı yanıt akışı ve sepet/ödeme adımlarındaki terk nedenlerinin düzenli takibini başlattım.
 
 ---
