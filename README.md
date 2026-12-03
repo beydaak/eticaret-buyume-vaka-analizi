@@ -44,7 +44,8 @@ Satışları tıkanmış ve reklam maliyeti kontrolden çıkmış **Lüks Dermok
 9. 90 günlük, en az 10 somut aksiyon önerisi
 
 <!-- EKRAN GÖRÜNTÜSÜ: Yönetim talep e-postası (isimler ve e-posta adresleri sansürlü) -->
-<!-- ![Üst Yönetim talep e-postası](assets/ekran-goruntuleri/01-yonetim-talebi.png) -->
+![Üst Yönetim talep e-postası](assets/ekran-goruntuleri/01-yonetim-talebi.png)
+*Gönderen: Üst Yönetim → Alıcı: Dijital Büyüme Uzmanı (30 Temmuz 2026). İsim, e-posta, marka, rakip ve bağlantılar gizlenmiştir.*
 
 ### Teslim: 8 günde 41 sayfalık "Marka 360° Analiz Çalışması" (7 Ağustos 2026)
 Talepten yalnızca 8 gün sonra, tüm başlıkları kapsayan 41 sayfalık analiz raporunu ve hızlı uygulama yol haritasını teslim ettim. Raporun öne çıkan tespitleri:
@@ -59,7 +60,8 @@ Talepten yalnızca 8 gün sonra, tüm başlıkları kapsayan 41 sayfalık analiz
 | Eski reklam yapısı | Tekli ürün odaklı PMax, sipariş başı maliyet **₺590** |
 
 <!-- EKRAN GÖRÜNTÜSÜ: 360° Analiz raporundan kapak + 1-2 sayfa (marka logosu bulanık) -->
-<!-- ![Marka 360° Analiz Çalışması](assets/ekran-goruntuleri/02-360-analiz-raporu.png) -->
+![Marka 360° Analiz raporunun teslim e-postası](assets/ekran-goruntuleri/02-360-analiz-raporu.png)
+*Gönderen: Dijital Büyüme Uzmanı → Alıcı: Üst Yönetim (rapor teslimi, Ağustos 2026). İsim, e-posta, marka, rakip ve bağlantılar gizlenmiştir.*
 
 ### Devraldığım Tablo (Ağustos 2026)
 - Kendi site kanalında aylık satış **5 adette** tıkanmıştı (₺12.500,76 ciro).
@@ -121,7 +123,8 @@ Setler pazaryerlerinde bulunmadığı için doğrudan fiyat karşılaştırması
 - Moodboard ve **5 aktif içerik ikonu** (Peptitler, Polirevitalizan Kompleks, Hyalüronik Asit, AHA/PHA, Kolajen & Lipitler) içeren ürün bileşimi tasarımını hazırladım.
 
 <!-- EKRAN GÖRÜNTÜSÜ: Moodboard ve ürün bileşimi tasarımı (ürün logoları bulanık) -->
-<!-- ![Moodboard ve aktif içerik tasarımı](assets/ekran-goruntuleri/04-moodboard-tasarim.png) -->
+![Grafik Tasarım Ekibi brifi](assets/ekran-goruntuleri/04-tasarim-brifi.png)
+*Gönderen: Dijital Büyüme Uzmanı → Alıcı: Grafik Tasarım Ekibi (2 Eylül 2026). İsim, e-posta, marka, rakip ve bağlantılar gizlenmiştir.*
 
 ### 💻 Yazılım / E-Ticaret Altyapı Koordinasyonu (18 Eylül 2026)
 Kurumsal E-Ticaret Altyapısı (ERP/CMS) üzerinde marka sayfası için yeni şablon ve navigasyon şeması tasarladım ve Yazılım/Altyapı Ekibi, Grafik Tasarım Ekibi ve SEO tarafını aynı brifte buluşturdum:
@@ -129,7 +132,8 @@ Kurumsal E-Ticaret Altyapısı (ERP/CMS) üzerinde marka sayfası için yeni şa
 - **Alt kısım, "Ürün Bileşimine Göre":** 5 aktif içerik bazlı filtre (etken madde ve cilt endişesine göre hızlı ürün bulma).
 
 <!-- EKRAN GÖRÜNTÜSÜ: Yeni marka sayfası şablonu / navigasyon şeması -->
-<!-- ![Yeni marka sayfası ve navigasyon şeması](assets/ekran-goruntuleri/05-sayfa-sablonu.png) -->
+![Yeni marka sayfası ve navigasyon şeması](assets/ekran-goruntuleri/05-sayfa-sablonu.png)
+*Gönderen: Dijital Büyüme Uzmanı → Alıcı: Tasarım, SEO ve Yazılım Ekipleri (18 Eylül 2026). İsim, e-posta, marka, rakip ve bağlantılar gizlenmiştir.*
 
 ### 🔎 Teknik SEO ve GEO (Yapay Zeka Görünürlüğü)
 - Rutin odaklı **2 blog içeriği** (4 ve 15 Eylül 2026) yayına alındı: "40 yaş sonrası kırışıklık bakımı" ve "cilt ihtiyacına göre doğru rutin".
@@ -144,7 +148,8 @@ Kurumsal E-Ticaret Altyapısı (ERP/CMS) üzerinde marka sayfası için yeni şa
 | Ortalama konum (son 28 gün) | 13,5 | 9,1 | 4,4 sıra yukarı, **ilk sayfaya giriş** |
 
 <!-- EKRAN GÖRÜNTÜSÜ: Google Search Console performans karşılaştırması (sorgu filtresi sansürlü) -->
-<!-- ![Search Console organik performans](assets/ekran-goruntuleri/06-search-console.png) -->
+![Search Console organik performans](assets/ekran-goruntuleri/06-search-console.png)
+*Google Search Console, marka sorguları, son 3 ay ve önceki 3 ay. Sorgu filtresindeki marka adı gizlenmiştir.*
 
 ### 📣 Performans Pazarlama Ajansı Yönetimi (18 Eylül 2026)
 Ajansa tek bir yazılı brifle kampanyanın tüm çerçevesini verdim:
@@ -155,7 +160,8 @@ Ajansa tek bir yazılı brifle kampanyanın tüm çerçevesini verdim:
 - **Kampanya yapısı:** Verimsiz eski kampanyalar durduruldu; yeni set görselleri ve yüksek satın alma niyetli kitle sinyalleriyle Maksimum Performans (PMax) yapısı yeniden kuruldu.
 
 <!-- EKRAN GÖRÜNTÜSÜ: Ajansa gönderilen brif e-postası (alıcılar ve URL'ler sansürlü) -->
-<!-- ![Performans Pazarlama Ajansı brifi](assets/ekran-goruntuleri/07-ajans-brifi.png) -->
+![Performans Pazarlama Ajansı brifi](assets/ekran-goruntuleri/07-ajans-brifi.png)
+*Gönderen: Dijital Büyüme Uzmanı → Alıcı: Performans Pazarlama Ajansı (18 Eylül 2026). İsim, e-posta, marka, rakip ve bağlantılar gizlenmiştir.*
 
 ### 🎬 Sosyal Medya, Operasyon ve Müşteri Deneyimi
 - Sosyal medya ekibine, setlerin doğru uygulama sırasını ve dokularını gösteren **eğitici Reels videosu** brifi verdim; blog içeriklerinin hikaye ve bio link yönlendirmelerinde kullanılmasını sağladım.
@@ -177,7 +183,18 @@ Ajansa tek bir yazılı brifle kampanyanın tüm çerçevesini verdim:
 Eski kampanyada **tek bir siparişe** harcanan tutarla, yeni yapıda yaklaşık **8 lüks ürün / set siparişi** alınır hale geldi. Reklam trafiğinin sitedeki dönüşüm oranı **%11,6**'ya çıktı.
 
 <!-- EKRAN GÖRÜNTÜSÜ: Google Ads eski kampanya vs. yeni kampanya (kampanya adı sansürlü) -->
-<!-- ![Google Ads CPA karşılaştırması](assets/ekran-goruntuleri/08-google-ads-cpa.png) -->
+**Önce:** eski tekli ürün PMax kampanyası (194 tıklama, 3,49 dönüşüm, ₺590 CPA)
+
+![Google Ads eski kampanya](assets/ekran-goruntuleri/08-google-ads-eski-kampanya.png)
+
+**Sonra:** set sayfalarına yönlendirilen yeni yapı, 24–30 Eylül 2026 (₺66,08 CPA)
+
+![Google Ads yeni dönem](assets/ekran-goruntuleri/08-google-ads-yeni-donem.png)
+
+**Eylül–Ekim toplamı:** 660 tıklama, 67,87 dönüşüm, ₺107 CPA, ₺7.240 maliyet
+
+![Google Ads Eylül–Ekim performansı](assets/ekran-goruntuleri/08-google-ads-eylul-ekim.png)
+*Kampanya adındaki marka adı gizlenmiştir.*
 
 ### Aylık e-ticaret sonuçları (kendi site kanalı)
 
@@ -204,7 +221,8 @@ Eski kampanyada **tek bir siparişe** harcanan tutarla, yeni yapıda yaklaşık 
 | Satışın kayması | Komisyonlu pazaryerinden komisyonsuz kendi site kanalına |
 
 <!-- EKRAN GÖRÜNTÜSÜ: E-ticaret paneli aylık satış ve ciro (diğer marka satırları sansürlü) -->
-<!-- ![E-ticaret paneli aylık satış](assets/ekran-goruntuleri/09-eticaret-satis.png) -->
+![E-ticaret paneli aylık satış](assets/ekran-goruntuleri/09-eticaret-satis.png)
+*E-ticaret paneli, marka satırı. Marka adı ve diğer markaların satırları gizlenmiştir.*
 
 ---
 
