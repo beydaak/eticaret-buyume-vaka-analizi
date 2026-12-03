@@ -1,4 +1,4 @@
-# Lüks Dermokozmetik Markası: Yönetim Talebinden 8,2x ROAS'a 360° Büyüme Dönüşümü
+# Lüks Dermokozmetik Markası: Yönetim Talebinden 14x ROAS'a 360° Büyüme Dönüşümü
 
 **D2C E-Ticaret Büyüme, SEO/GEO ve Performans Pazarlama Vaka Analizi**
 
@@ -16,10 +16,10 @@ Satışları tıkanmış ve reklam maliyeti kontrolden çıkmış **Lüks Dermok
 |---|---|---|---|
 | Sipariş başı reklam maliyeti (Google Ads CPA) | ₺590,00 | **₺66,08** | **8,9 kat daha ucuz** |
 | Site dönüşüm oranı (reklam trafiği) | — | **%11,6** | |
-| Site siparişi | 5 adet (Ağustos) | **29 adet** (Eylül–Ekim) | **+%480** |
-| Toplam net ciro (Eylül – 25 Kasım) | | **₺92.295,90** | |
+| Site siparişi | 5 adet (Ağustos) | **33 adet** (Eylül), 29 adet (Ekim) | **+%560** |
+| Toplam net ciro (Eylül – 25 Kasım) | | **₺156.824,74** | |
 | Toplam reklam yatırımı | | ₺11.210 | |
-| Genel net ROAS | | **8,23x** | |
+| Genel net ROAS | | **13,99x** | |
 | Organik ortalama konum (son 28 gün) | 13,5 | **9,1** | 4,4 sıra yukarı |
 | Organik tıklama (son 3 ay) | 5 | **17** | **+%240** |
 
@@ -204,28 +204,29 @@ Eski kampanyada **tek bir siparişe** harcanan tutarla, yeni yapıda yaklaşık 
 | Dönem | Reklam harcaması | Net sipariş | Net ciro | Ortalama sepet (AOV) | Net CPA | Net ROAS |
 |---|---|---|---|---|---|---|
 | Ağustos 2026 *(baz dönem)* | — | 5 | ₺12.500,76 | ₺2.500,15 | — | — |
-| Eylül–Ekim 2026 *(set lansmanı ve optimizasyon)* | ₺7.560 | **29** | ₺59.546,52 | ₺2.053,33 | ₺260,69 | 7,88x |
+| Eylül 2026 *(set lansmanı)* | ₺3.000 | **33** | ₺64.528,84 | ₺1.955,42 | ₺90,91 | 21,51x |
+| Ekim 2026 *(tam ay optimizasyon)* | ₺4.560 | **29** | ₺59.546,52 | ₺2.053,33 | ₺157,24 | 13,06x |
 | 1–25 Kasım 2026 *(11.11 / Black Friday)* | ₺3.650 | 11 | ₺32.749,38 | **₺2.977,22** | ₺331,82 | 8,97x |
-| **Toplam (Eylül – 25 Kasım)** | **₺11.210** | **40** | **₺92.295,90** | ₺2.307,40 | **₺280,25** | **8,23x** |
+| **Toplam (Eylül – 25 Kasım)** | **₺11.210** | **73** | **₺156.824,74** | ₺2.148,28 | **₺153,56** | **13,99x** |
 
-*Eylül–Ekim reklam harcaması, aylık bütçelerin toplamıdır (₺3.000 + ₺4.560). Google Ads paneli aynı dönem için ₺7.240 gösterir; panel harcamasıyla dönem ROAS'ı 8,22x'tir.*
+*Eylül ve Ekim reklam harcamaları aylık bütçelerdir (₺3.000 ve ₺4.560). Google Ads paneli iki ay için toplam ₺7.240 gösterir; panel harcamasıyla iki ayın birlikte ROAS'ı 17,14x'tir. Sipariş ve ciro rakamları e-ticaret panelinin aylık ekran görüntülerinden alınmıştır.*
 
 ### Büyük resim
 
 | KPI | Değer |
 |---|---|
 | Toplam reklam yatırımı | ₺11.210 |
-| Toplam net sipariş | 40 adet |
-| Toplam net ciro | ₺92.295,90 |
-| **Genel net ROAS** | **8,23x** |
-| Ortalama net CPA | ₺280,25 (eski yapıdaki ₺590'a göre **%52,5 daha düşük**) |
-| Site siparişi | Ağustos 5 → Eylül–Ekim 29 (+%480) |
-| Kasım ortalama sepet | ₺2.977,22 (Eylül–Ekim'e göre **+%45**) |
+| Toplam net sipariş | 73 adet |
+| Toplam net ciro | ₺156.824,74 |
+| **Genel net ROAS** | **13,99x** |
+| Ortalama net CPA | ₺153,56 (eski yapıdaki ₺590'a göre **%74 daha düşük**) |
+| Site siparişi | Ağustos 5 → Eylül 33 (+%560) → Ekim 29 → 1–25 Kasım 11 |
+| Kasım ortalama sepet | ₺2.977,22 (Ekim'e göre **+%45**, Eylül'e göre +%52) |
 | Satışın kayması | Komisyonlu pazaryerinden komisyonsuz kendi site kanalına |
 
 <!-- EKRAN GÖRÜNTÜSÜ: E-ticaret paneli aylık satış ve ciro (diğer marka satırları sansürlü) -->
 ![E-ticaret paneli aylık satış](assets/ekran-goruntuleri/09-eticaret-satis.png)
-*E-ticaret paneli, marka satırı. Marka adı ve diğer markaların satırları gizlenmiştir.*
+*E-ticaret paneli, Ağustos, Eylül ve Ekim 2026 aylık satış ekranlarından marka satırı. Marka adı ve diğer markaların satırları gizlenmiştir.*
 
 ---
 
@@ -236,10 +237,10 @@ Kasım kampanya döneminde Google Ads paneli **54,57 dönüşüm** gösterirken 
 
 | Dönem | Panel dönüşümü | Net sipariş | Panel CPA | Gerçek net CPA |
 |---|---|---|---|---|
-| Eylül–Ekim 2026 | 67,87 | 29 | ₺107,00 | ₺260,69 |
+| Eylül–Ekim 2026 | 67,87 | 62 | ₺107,00 | ₺121,94 |
 | 1–25 Kasım 2026 | 54,57 | 11 | ₺66,95 | ₺331,82 |
 
-Eylül–Ekim'de panel her 2,3 dönüşümde 1 net sipariş gösterirken, Kasım'da bu oran 5'e 1'e çıktı. Kampanya döneminde açılan fark, sorunun ölçüm kurgusunda olduğunu gösterdi.
+Eylül–Ekim'de panel dönüşümü ile net sipariş neredeyse bire bir örtüşürken (67,87'ye 62), Kasım'da panel her 5 dönüşümde yalnızca 1 net sipariş gösterdi. Kampanya döneminde açılan fark, sorunun ölçüm kurgusunda olduğunu gösterdi.
 
 ### Teşhis
 - "Sepete Ekle" ve "Ödeme Başlat" gibi **mikro dönüşümler** Google Ads'te **Birincil (Primary)** hedef olarak açık kalmıştı. Algoritma, satın almayan ama sepete ürün ekleyen kullanıcıları "başarı" olarak öğreniyordu.
