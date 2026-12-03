@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dermokozmetik Büyüme Vakası</title>
+<meta name="description" content="Lüks dermokozmetik D2C markası için yönetim talebinden 8,2x ROAS'a uzanan 360° e-ticaret büyüme, SEO/GEO ve performans pazarlama vaka analizi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f7fb; --surface:#ffffff; --surface-2:#eef1f8; --border:#e1e5ef;
+  --text:#14182b; --text-2:#5b6278; --text-3:#8a90a3;
+  --accent:#1f3c88; --accent-soft:#e3e9f8;
+  --s1:#257de0; --s2:#f47230; --muted:#c3cad9;
+  --good:#0a7d32; --bad:#c43a3a;
+  --grid:#e9ecf3;
+  --hero-1:#0f1d47; --hero-2:#1f3c88;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#0e1120; --surface:#171b2e; --surface-2:#1f2440; --border:#2a3050;
+    --text:#eef0f7; --text-2:#a6adc4; --text-3:#7c839c;
+    --accent:#8fa9ff; --accent-soft:#25305a;
+    --s1:#338ced; --s2:#e76624; --muted:#3d4566;
+    --good:#3ccf6e; --bad:#ff7a7a;
+    --grid:#262b45;
+    --hero-1:#0a1233; --hero-2:#1a2d6b;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#0e1120; --surface:#171b2e; --surface-2:#1f2440; --border:#2a3050;
+  --text:#eef0f7; --text-2:#a6adc4; --text-3:#7c839c;
+  --accent:#8fa9ff; --accent-soft:#25305a;
+  --s1:#338ced; --s2:#e76624; --muted:#3d4566;
+  --good:#3ccf6e; --bad:#ff7a7a;
+  --grid:#262b45;
+  --hero-1:#0a1233; --hero-2:#1a2d6b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;height:56px;overflow-x:auto;white-space:nowrap}
+nav.top a{color:var(--text-2);text-decoration:none;font-size:14px;font-weight:500}
+nav.top a:hover{color:var(--text)}
+nav.top .brand{color:var(--text);font-weight:700;margin-right:auto}
+.theme-btn{border:1px solid var(--border);background:var(--surface);color:var(--text-2);border-radius:8px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+header.hero{background:linear-gradient(135deg,var(--hero-1),var(--hero-2));color:#fff;padding:72px 0 64px}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#c9d6ff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:6px 12px;border-radius:999px}
+header.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:18px 0 16px;font-weight:800;letter-spacing:-.02em}
+header.hero p.lead{font-size:clamp(16px,2vw,19px);color:#d7def5;max-width:760px;margin:0}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.flow span{font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-40px;position:relative}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px 18px 16px;box-shadow:0 6px 24px rgba(15,29,71,.07)}
+.kpi .label{font-size:13px;color:var(--text-2);font-weight:500}
+.kpi .value{font-size:30px;font-weight:800;letter-spacing:-.02em;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.kpi .sub{font-size:13px;color:var(--text-3)}
+.kpi .sub b{color:var(--good);font-weight:600}
+section{padding:64px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-num{font-size:14px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:8px;padding:4px 10px}
+h2{font-size:clamp(24px,3.2vw,32px);margin:0;letter-spacing:-.01em}
+.sec-intro{color:var(--text-2);max-width:760px;margin:6px 0 28px;font-size:16px}
+h3{font-size:18px;margin:0 0 8px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px}
+.card p{margin:0;color:var(--text-2);font-size:15px}
+.card ul{margin:8px 0 0;padding-left:18px;color:var(--text-2);font-size:15px}
+.card li{margin:4px 0}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--text-2);background:var(--surface-2);border-radius:6px;padding:2px 8px;margin-bottom:10px}
+.timeline{position:relative;padding-left:26px;border-left:2px solid var(--border);margin-left:6px}
+.tl-item{position:relative;padding:0 0 22px}
+.tl-item::before{content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.tl-date{font-size:13px;font-weight:600;color:var(--accent)}
+.tl-item h3{margin:2px 0 4px}
+.tl-item p{margin:0;color:var(--text-2);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-3);font-weight:600}
+td.num,th.num{text-align:right}
+tr.total td{font-weight:700;border-top:2px solid var(--border)}
+.table-scroll{overflow-x:auto}
+.chart-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px 20px 16px}
+.chart-card h3{margin-bottom:2px}
+.chart-card .cap{font-size:13px;color:var(--text-2);margin:0 0 14px}
+.chart-box{position:relative;height:280px}
+.callout{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;padding:16px 18px;color:var(--text);font-size:15px;margin-top:18px}
+.big-compare{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;padding:12px 0 4px}
+.big-compare .old{font-size:40px;font-weight:800;color:var(--text-3);text-decoration:line-through;text-decoration-thickness:3px}
+.big-compare .new{font-size:56px;font-weight:800;color:var(--good);letter-spacing:-.02em}
+.big-compare .arrow{font-size:28px;color:var(--text-3)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 14px 40px;color:var(--text-2);font-size:15px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+:root[data-theme="dark"] .steps li::before{color:#0e1120}
+.set-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:4px}
+.set-list div{background:var(--surface-2);border-radius:10px;padding:10px 12px;font-size:14px;font-weight:500}
+.set-list small{display:block;color:var(--text-3);font-weight:400}
+footer{margin-top:72px;padding:28px 0 40px;border-top:1px solid var(--border);color:var(--text-3);font-size:13px}
+.legend-note{font-size:12px;color:var(--text-3);margin-top:8px}
+@media (max-width:900px){
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:1fr 1fr}
+  .set-list{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .set-list{grid-template-columns:1fr}
+  .kpi .value{font-size:26px}
+  .big-compare .new{font-size:44px}
+  header.hero{padding:52px 0 60px}
+  .chart-box{height:240px}
+}
+</style>
+</head>
+<body>
+
+<nav class="top"><div class="wrap">
+  <span class="brand">360° Büyüme Vakası</span>
+  <a href="#talep">Yönetim Talebi</a>
+  <a href="#koordinasyon">360° Koordinasyon</a>
+  <a href="#sonuclar">Finansal Sonuçlar</a>
+  <a href="#cikarimlar">Teknik Çıkarımlar</a>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Tema değiştir">◐ Tema</button>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="eyebrow">D2C E-Ticaret · Growth · SEO/GEO · Performans Pazarlama</span>
+  <h1>Yönetim talebinden<br>8,2x ROAS'a 360° dönüşüm</h1>
+  <p class="lead">Satışları tıkanmış bir Lüks Dermokozmetik Markası'nı; ürün kurgusu, tasarım, yazılım, reklam ajansı ve müşteri deneyimini tek bir büyüme hedefinde birleştirerek uçtan uca yeniden yapılandırdım.</p>
+  <div class="flow"><span>1 · Yönetim Talebi</span><span>2 · 360° Ekip Koordinasyonu</span><span>3 · Finansal Sonuçlar</span><span>4 · Teknik Çıkarımlar</span></div>
+</div></header>
+
+<div class="wrap">
+  <div class="kpis">
+    <div class="kpi"><div class="label">Sipariş başı reklam maliyeti</div><div class="value">₺66,08</div><div class="sub">₺590'dan · <b>8,9 kat ucuz</b></div></div>
+    <div class="kpi"><div class="label">Genel net ROAS</div><div class="value">8,23x</div><div class="sub">₺11.210 yatırım → ₺92.295,90 ciro</div></div>
+    <div class="kpi"><div class="label">Site siparişi</div><div class="value">5 → 29</div><div class="sub">Ağustos → Eylül–Ekim · <b>+%480</b></div></div>
+    <div class="kpi"><div class="label">Organik ortalama konum</div><div class="value">13,5 → 9,1</div><div class="sub">Son 28 gün · <b>ilk sayfa</b></div></div>
+  </div>
+
+  <!-- 1. YÖNETİM TALEBİ -->
+  <section id="talep">
+    <div class="sec-head"><span class="sec-num">01</span><h2>Yönetim Talebi</h2></div>
+    <p class="sec-intro">Üst Yönetim, satışları ve reklam verimliliği düşen premium cilt bakım kategorisi için 9 başlıklı kapsamlı bir analiz ve 90 günlük aksiyon planı istedi. Analizi 8 günde teslim ettim, ardından uygulamanın sahibi oldum.</p>
+    <div class="grid-2">
+      <div class="card">
+        <div class="timeline">
+          <div class="tl-item"><div class="tl-date">30 Temmuz 2026</div><h3>9 başlıklı yönetim talebi</h3><p>Satış, fiyat rekabeti, SEO, reklam, 4 pazaryeri, içerik kalitesi, kampanya, SWOT ve en az 10 somut öneri.</p></div>
+          <div class="tl-item"><div class="tl-date">7 Ağustos 2026</div><h3>41 sayfalık 360° analiz teslimi</h3><p>8 günde tüm başlıklar, rakip ve Buybox analizi, reklam incelemesi ve hızlı uygulama yol haritası.</p></div>
+          <div class="tl-item"><div class="tl-date">2 – 18 Eylül 2026</div><h3>Ekiplere yazılı brifler</h3><p>Grafik tasarım, yazılım/altyapı, SEO, performans pazarlama ajansı ve sosyal medya.</p></div>
+          <div class="tl-item" style="padding-bottom:0"><div class="tl-date">24 Eylül 2026 →</div><h3>Yeni yapı yayında</h3><p>Set odaklı kampanya ilk haftasında sipariş başı maliyet ₺66,08'e indi.</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="tag">Devraldığım tablo</span>
+        <h3>Rapordan öne çıkan tespitler</h3>
+        <div class="table-scroll"><table>
+          <tr><td>2026 toplam satış (tüm kanallar)</td><td class="num">212 adet · ₺528.484,50</td></tr>
+          <tr><td>Ortalama birim satış fiyatı</td><td class="num">₺2.492,85</td></tr>
+          <tr><td>Brüt marj</td><td class="num">%38,5</td></tr>
+          <tr><td>En çok satan 20 ürünün payı</td><td class="num">%82</td></tr>
+          <tr><td>Ağustos site satışı</td><td class="num">5 adet · ₺12.500,76</td></tr>
+          <tr><td>Eski PMax sipariş başı maliyeti</td><td class="num">₺590,00</td></tr>
+        </table></div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:18px">
+      <div class="chart-card">
+        <h3>Satış kanalı dağılımı</h3>
+        <p class="cap">2026 satış adedine göre kanal payları. Kendi site, pazaryeri komisyonu ödenmeyen tek kanal.</p>
+        <div class="chart-box"><canvas id="chKanal" role="img" aria-label="Kanal dağılımı: Pazaryeri A yüzde 41,5, kendi site yüzde 36, Pazaryeri B yüzde 9,9, Pazaryeri C yüzde 3, diğer yüzde 9,6"></canvas></div>
+      </div>
+      <div class="card">
+        <span class="tag">Pazaryeri ve Buybox denetimi · 30 ürün</span>
+        <h3>Fiyatla değil, kurguyla rekabet</h3>
+        <ul>
+          <li><b>Pazaryeri A:</b> 13 üründen yalnızca 1'inde Buybox bizde; fiyat açığı ₺26 – ₺774. Buna karşın 3 popüler üründe kendi site %13 – %24 daha ucuz.</li>
+          <li><b>Pazaryeri B:</b> 10 üründe de Buybox kaybedilmiş; bir rakibin fiyat botuyla <b>10 kuruş</b> farkla öne geçtiği tespit edildi.</li>
+          <li><b>Pazaryeri C:</b> 7 üründen 4'ünde en ucuz satıcı bizdik, ancak bu avantaj görünürlüğe dönmüyordu.</li>
+        </ul>
+        <div class="callout">Pazaryerinde %15 – 20 komisyon ödenirken sitede %10 – 12 daha avantajlı fiyat verilebiliyordu. Karar: pazaryerinde olmayan <b>siteye özel setlerle</b> trafiği komisyonsuz kanala çekmek.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 360° KOORDİNASYON -->
+  <section id="koordinasyon">
+    <div class="sec-head"><span class="sec-num">02</span><h2>360° Ekip Koordinasyonu</h2></div>
+    <p class="sec-intro">Kendi alanımda kalmadım. Şirket içindeki ve dışındaki tüm paydaşları yazılı brifler ve takip edilebilir aksiyonlarla tek bir büyüme hedefinde buluşturdum.</p>
+
+    <div class="card" style="margin-bottom:18px">
+      <span class="tag">Kategori Yönetimi</span>
+      <h3>6 bakım protokolü / set kurgusu</h3>
+      <p style="margin-bottom:12px">Tekli ürün fiyat savaşından çıkmak ve sepet tutarını büyütmek için cilt problemine özel, pazaryerlerinde bulunmayan setler.</p>
+      <div class="set-list">
+        <div>Yaşlanma Karşıtı & Kırışıklık<small>Ana odak seti</small></div>
+        <div>Gündüz ve Gece Temel Bakım<small>Günlük rutin</small></div>
+        <div>Göz Çevresi ve Cilt Yenileme<small>Göz çevresi</small></div>
+        <div>Yoğun Nem ve Dolgunluk<small>Nem ve dolgunluk</small></div>
+        <div>Mevsim Geçişi Hücresel İkili<small>Mevsimsel bakım</small></div>
+        <div>Hücresel Yenilenme<small>Cilt yenileme</small></div>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card"><span class="tag">Grafik Tasarım Ekibi · 2 Eylül</span><h3>Görsel standart ve brif</h3>
+        <ul><li>9 üründe tek görsel olduğu tespit edildi</li><li>1000x1000 px WebP, lacivert zemin, 3D hücre efekti</li><li>Moodboard ve 5 aktif içerik ikonu</li><li>Şişe + doku + rutin infografiği</li></ul></div>
+      <div class="card"><span class="tag">Yazılım/Altyapı Ekibi · 18 Eylül</span><h3>Yeni marka sayfası şablonu</h3>
+        <ul><li>Üstte "İhtiyaca Göre" 6 set podyumu</li><li>6 ayrı set açılış sayfası</li><li>Altta "Ürün Bileşimine Göre" 5 etken madde filtresi</li><li>Tasarım, SEO ve yazılım tek brifte</li></ul></div>
+      <div class="card"><span class="tag">Teknik SEO & GEO</span><h3>Arama ve yapay zeka görünürlüğü</h3>
+        <ul><li>2 rutin odaklı blog (4 ve 15 Eylül)</li><li>40 ürüne JSON-LD şema, SSS, iç link, meta açıklama</li><li>Kategori metni yeniden yazıldı</li><li>Yapay zeka asistanlarının alıntılayabileceği yapılandırılmış içerik</li></ul></div>
+      <div class="card"><span class="tag">Performans Pazarlama Ajansı · 18 Eylül</span><h3>Kampanya ve mesaj çerçevesi</h3>
+        <ul><li>Trafik tekli ürün yerine 6 set sayfasına</li><li>Aranma hacmine göre kelime önceliği</li><li>"%100 yetkili satıcı" güven vurgusu</li><li>PMax yapısı yeni set görselleri ve yüksek niyetli kitle sinyalleriyle yeniden kuruldu</li></ul></div>
+      <div class="card"><span class="tag">Mevzuat uyumu</span><h3>Medikal değil, kozmetik dil</h3>
+        <p>"Tedavi" ve "botoks" gibi medikal beyanlar yerine <i>"mimik ve çizgi görünümünü yumuşatmaya yardımcı formül"</i> gibi kozmetik mevzuatına uygun ifadeler. Politika uyarısı riskini kapattı.</p></div>
+      <div class="card"><span class="tag">Sosyal Medya · Operasyon · Müşteri Deneyimi</span><h3>Uçtan uca deneyim</h3>
+        <ul><li>Set uygulama sırasını gösteren Reels brifi</li><li>Ürün gönderimi ve kampanya stok hazırlığı için depo koordinasyonu</li><li>Müşteri sorularına hızlı yanıt akışı, sepet terk takibi</li></ul></div>
+    </div>
+
+    <div class="grid-2" style="margin-top:18px">
+      <div class="chart-card">
+        <h3>Anahtar kelime aranma hacmi</h3>
+        <p class="cap">Ajansa verilen kelime önceliğinin dayanağı (aylık arama).</p>
+        <div class="chart-box"><canvas id="chKelime" role="img" aria-label="Aylık aranma hacmi: marka 2400, göz çevresi serisi 1300, göz kremi 720, krem 480, amiral seri 390, serum 260"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <h3>Organik arama performansı</h3>
+        <p class="cap">Google Search Console, marka sorguları. Önceki dönem ve son dönem.</p>
+        <div class="table-scroll"><table>
+          <tr><th>Metrik</th><th class="num">Önce</th><th class="num">Sonra</th><th class="num">Değişim</th></tr>
+          <tr><td>Tıklama (3 ay)</td><td class="num">5</td><td class="num">17</td><td class="num">+%240</td></tr>
+          <tr><td>Gösterim (3 ay)</td><td class="num">768</td><td class="num">947</td><td class="num">+%23,3</td></tr>
+          <tr><td>Tıklama oranı (3 ay)</td><td class="num">%0,7</td><td class="num">%1,8</td><td class="num">+1,1 puan</td></tr>
+          <tr><td>Ortalama konum (28 gün)</td><td class="num">13,5</td><td class="num">9,1</td><td class="num">4,4 sıra yukarı</td></tr>
+        </table></div>
+        <p class="legend-note">Ortalama konumda düşük değer daha iyidir; 10'un altı, Google'da ilk sayfa demektir.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FİNANSAL SONUÇLAR -->
+  <section id="sonuclar">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Finansal Sonuçlar</h2></div>
+    <p class="sec-intro">Set odaklı yeni reklam yapısı, eski kampanyada tek bir siparişe harcanan tutarla yaklaşık 8 lüks ürün / set siparişi almayı mümkün kıldı.</p>
+
+    <div class="card" style="text-align:center;margin-bottom:18px">
+      <span class="tag">Google Ads · sipariş başı maliyet</span>
+      <div class="big-compare"><span class="old">₺590</span><span class="arrow">→</span><span class="new">₺66,08</span></div>
+      <p>Eski PMax: 194 tıklama, 3,49 dönüşüm, ₺2.060 · Yeni yapı (24 – 30 Eylül): 68 tıklama, 7,89 dönüşüm, ₺521 · Site dönüşüm oranı <b>%11,6</b></p>
+    </div>
+
+    <div class="grid-2">
+      <div class="chart-card">
+        <h3>Sipariş başı maliyet (Google Ads paneli)</h3>
+        <p class="cap">Eski yapıdan yeni yapıya CPA, ₺.</p>
+        <div class="chart-box"><canvas id="chCpa" role="img" aria-label="CPA: eski PMax 590 TL, 24-30 Eylül 66,08 TL, Eylül-Ekim 107 TL, 1-25 Kasım 66,95 TL"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <h3>Site net sipariş adedi</h3>
+        <p class="cap">Kendi site kanalı, e-ticaret paneli.</p>
+        <div class="chart-box"><canvas id="chSiparis" role="img" aria-label="Net sipariş: Ağustos 5, Eylül-Ekim 29, 1-25 Kasım 11"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <h3>Reklam yatırımı ve net ciro</h3>
+        <p class="cap">Aynı ölçekte, ₺. Etiketler dönem ROAS'ını gösterir.</p>
+        <div class="chart-box"><canvas id="chCiro" role="img" aria-label="Eylül-Ekim: 7.560 TL harcama, 59.546,52 TL ciro, ROAS 7,88x. 1-25 Kasım: 3.650 TL harcama, 32.749,38 TL ciro, ROAS 8,97x"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <h3>Ortalama sepet tutarı</h3>
+        <p class="cap">Sipariş başı net ciro, ₺. Kasım'da setlerle sepet Eylül–Ekim'e göre %45 büyüdü.</p>
+        <div class="chart-box"><canvas id="chSepet" role="img" aria-label="Ortalama sepet: Ağustos 2.500,15 TL, Eylül-Ekim 2.053,33 TL, 1-25 Kasım 2.977,22 TL"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h3>Dönemsel performans tablosu</h3>
+      <div class="table-scroll"><table>
+        <tr><th>Dönem</th><th class="num">Reklam</th><th class="num">Sipariş</th><th class="num">Net ciro</th><th class="num">Sepet</th><th class="num">Net CPA</th><th class="num">Net ROAS</th></tr>
+        <tr><td>Ağustos 2026 (baz)</td><td class="num">—</td><td class="num">5</td><td class="num">₺12.500,76</td><td class="num">₺2.500,15</td><td class="num">—</td><td class="num">—</td></tr>
+        <tr><td>Eylül – Ekim 2026</td><td class="num">₺7.560</td><td class="num">29</td><td class="num">₺59.546,52</td><td class="num">₺2.053,33</td><td class="num">₺260,69</td><td class="num">7,88x</td></tr>
+        <tr><td>1 – 25 Kasım 2026</td><td class="num">₺3.650</td><td class="num">11</td><td class="num">₺32.749,38</td><td class="num">₺2.977,22</td><td class="num">₺331,82</td><td class="num">8,97x</td></tr>
+        <tr class="total"><td>Toplam (Eylül – 25 Kasım)</td><td class="num">₺11.210</td><td class="num">40</td><td class="num">₺92.295,90</td><td class="num">₺2.307,40</td><td class="num">₺280,25</td><td class="num">8,23x</td></tr>
+      </table></div>
+      <p class="legend-note">Eylül–Ekim reklam tutarı aylık bütçelerin toplamıdır (₺3.000 + ₺4.560). Google Ads paneli aynı dönem için ₺7.240 gösterir; panel harcamasıyla dönem ROAS'ı 8,22x'tir. Kaynak: <a href="data/performans_verileri.csv">data/performans_verileri.csv</a></p>
+    </div>
+  </section>
+
+  <!-- 4. TEKNİK ÇIKARIMLAR -->
+  <section id="cikarimlar">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Teknik Çıkarımlar</h2></div>
+    <p class="sec-intro">Kasım kampanya döneminde reklam paneli ile e-ticaret paneli arasındaki fark büyüdü. Panel verisine körü körüne güvenmek yerine ölçüm kurgusunu denetledim.</p>
+    <div class="grid-2">
+      <div class="chart-card">
+        <h3>Panel dönüşümü ve gerçek sipariş</h3>
+        <p class="cap">Google Ads'in saydığı dönüşüm ile e-ticaret panelindeki net sipariş.</p>
+        <div class="chart-box"><canvas id="chAttr" role="img" aria-label="Eylül-Ekim: 67,87 panel dönüşümü, 29 net sipariş. 1-25 Kasım: 54,57 panel dönüşümü, 11 net sipariş"></canvas></div>
+      </div>
+      <div class="card">
+        <span class="tag">Attribution ve funnel denetimi</span>
+        <h3>Teşhis</h3>
+        <p>Kasım'da panel 54,57 dönüşüm ve ₺66,95 CPA gösterirken gerçekte 11 sipariş oluştu ve net CPA ₺331,82 idi. "Sepete Ekle" ve "Ödeme Başlat" gibi mikro dönüşümler <b>Birincil (Primary)</b> hedef olarak açık kalmış, algoritma satın almayan kullanıcıları başarı olarak öğreniyordu. Ödeme adımında 40'tan fazla sepet terki görüldü.</p>
+        <h3 style="margin-top:18px">Raporlanan çözüm</h3>
+        <ol class="steps">
+          <li>Dönüşüm hedefini yalnızca kesinleşmiş <b>Satın Alma (Purchase)</b> adımına çekmek; mikro dönüşümleri İkincil olarak izlemek.</li>
+          <li>Sepet terk eden kullanıcılar için SMS / e-posta geri kazanım otomasyonu kurmak.</li>
+          <li>Ana KPI olarak panel dönüşümü yerine e-ticaret net siparişi ve net ROAS kullanmak.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top:18px">
+      <div class="card"><h3>Fiyatla değil, kurguyla rekabet</h3><p>Pazaryerinde olmayan setler, fiyat savaşını devre dışı bıraktı ve trafiği komisyonsuz kanala taşıdı.</p></div>
+      <div class="card"><h3>Yazılı brif, hız demektir</h3><p>Tasarım, yazılım, ajans ve sosyal medyaya giden net brifler 6 set sayfasını kısa sürede yayına aldı.</p></div>
+      <div class="card"><h3>Net veri panelden önce gelir</h3><p>Optimizasyon kararları reklam panelinin değil, e-ticaret panelinin gerçek siparişlerine göre verilmelidir.</p></div>
+    </div>
+  </section>
+</div>
+
+<footer><div class="wrap">
+  Bu sayfa, gerçek bir D2C E-Ticaret Platformu'ndaki çalışmanın anonimleştirilmiş özetidir. Ticari gizlilik ve KVKK gereği marka, şirket, ajans, rakip satıcı ve kişi adları paylaşılmamıştır. Veri seti: <a href="data/performans_verileri.csv">performans_verileri.csv</a>
+</div></footer>
+
+<script>
+(function(){
+  if(!window.Chart){ return; }
+  // Veriler data/performans_verileri.csv ile aynıdır.
+  var D = {
+    kanal: {labels:["Pazaryeri A","Kendi site","Pazaryeri B","Pazaryeri C","Diğer"], values:[41.5,36,9.9,3,9.6]},
+    kelime: {labels:["Marka adı","Göz çevresi serisi","Göz kremi","Krem","Amiral seri","Serum"], values:[2400,1300,720,480,390,260]},
+    cpa: {labels:["Eski PMax","24–30 Eyl","Eyl–Eki","1–25 Kas"], values:[590,66.08,107,66.95]},
+    siparis: {labels:["Ağustos","Eylül–Ekim","1–25 Kasım"], values:[5,29,11]},
+    ciro: {labels:["Eylül–Ekim","1–25 Kasım"], harcama:[7560,3650], ciro:[59546.52,32749.38], roas:["7,88x","8,97x"]},
+    sepet: {labels:["Ağustos","Eylül–Ekim","1–25 Kasım"], values:[2500.15,2053.33,2977.22]},
+    attr: {labels:["Eylül–Ekim","1–25 Kasım"], panel:[67.87,54.57], net:[29,11]}
+  };
+
+  var tl = new Intl.NumberFormat('tr-TR',{maximumFractionDigits:2});
+  var tl0 = new Intl.NumberFormat('tr-TR',{maximumFractionDigits:0});
+  function money(v){return '₺'+tl.format(v);}
+  function css(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim();}
+
+  // Basit etiket eklentisi: çubuk ucuna değer yazar (metin rengi, seri rengi değil)
+  var valueLabels = {
+    id:'valueLabels',
+    afterDatasetsDraw:function(chart,args,opts){
+      if(!opts || !opts.enabled) return;
+      var ctx=chart.ctx; ctx.save();
+      ctx.fillStyle=css('--text-2'); ctx.font='600 12px Inter, system-ui, sans-serif';
+      chart.data.datasets.forEach(function(ds,di){
+        if(opts.only!=null && opts.only!==di) return;
+        var meta=chart.getDatasetMeta(di); if(meta.hidden) return;
+        meta.data.forEach(function(el,i){
+          var txt = opts.text ? opts.text(ds.data[i],i,di) : ds.data[i];
+          if(chart.options.indexAxis==='y'){ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText(txt,el.x+6,el.y);}
+          else{ctx.textAlign='center';ctx.textBaseline='bottom';ctx.fillText(txt,el.x,el.y-6);}
+        });
+      });
+      ctx.restore();
+    }
+  };
+  Chart.register(valueLabels);
+
+  var charts=[];
+  function base(extra){
+    var grid=css('--grid'), t2=css('--text-2');
+    var o={
+      responsive:true, maintainAspectRatio:false,
+      layout:{padding:{top:22,right:24}},
+      interaction:{mode:'index',intersect:false},
+      plugins:{
+        legend:{display:false,labels:{color:t2,usePointStyle:true,pointStyle:'rectRounded',boxWidth:10,font:{family:'Inter',size:12}}},
+        tooltip:{backgroundColor:css('--surface'),titleColor:css('--text'),bodyColor:css('--text-2'),borderColor:css('--border'),borderWidth:1,padding:10,titleFont:{family:'Inter',weight:'600'},bodyFont:{family:'Inter'}}
+      },
+      scales:{
+        x:{grid:{display:false},border:{color:grid},ticks:{color:t2,font:{family:'Inter',size:12}}},
+        y:{beginAtZero:true,grid:{color:grid},border:{display:false},ticks:{color:t2,font:{family:'Inter',size:12}}}
+      }
+    };
+    return deepMerge(o,extra||{});
+  }
+  function deepMerge(a,b){for(var k in b){if(b[k]&&typeof b[k]==='object'&&!Array.isArray(b[k])&&typeof b[k]!=='function'){a[k]=deepMerge(a[k]||{},b[k]);}else{a[k]=b[k];}}return a;}
+  function bar(color,extra){return Object.assign({backgroundColor:color,borderRadius:4,borderSkipped:'start',maxBarThickness:46,borderColor:css('--surface'),borderWidth:{left:1,right:1}},extra||{});}
+
+  function build(){
+    charts.forEach(function(c){c.destroy();}); charts=[];
+    var s1=css('--s1'), s2=css('--s2'), muted=css('--muted');
+
+    charts.push(new Chart(document.getElementById('chKanal'),{type:'bar',
+      data:{labels:D.kanal.labels,datasets:[bar(D.kanal.labels.map(function(l){return l==='Kendi site'?s1:muted;}),{label:'Satış payı',data:D.kanal.values})]},
+      options:base({indexAxis:'y',interaction:{mode:'nearest',axis:'y'},layout:{padding:{right:48}},
+        plugins:{valueLabels:{enabled:true,text:function(v){return '%'+tl.format(v);}},tooltip:{callbacks:{label:function(c){return ' Satış payı: %'+tl.format(c.raw);}}}},
+        scales:{x:{grid:{display:true,color:css('--grid')},border:{display:false},ticks:{callback:function(v){return '%'+v;}}},y:{grid:{display:false},border:{color:css('--grid')}}}})}));
+
+    charts.push(new Chart(document.getElementById('chKelime'),{type:'bar',
+      data:{labels:D.kelime.labels,datasets:[bar(s1,{label:'Aylık arama',data:D.kelime.values})]},
+      options:base({indexAxis:'y',interaction:{mode:'nearest',axis:'y'},layout:{padding:{right:52}},
+        plugins:{valueLabels:{enabled:true,text:function(v){return tl0.format(v);}},tooltip:{callbacks:{label:function(c){return ' Aylık arama: '+tl0.format(c.raw);}}}},
+        scales:{x:{grid:{display:true,color:css('--grid')},border:{display:false}},y:{grid:{display:false},border:{color:css('--grid')}}}})}));
+
+    charts.push(new Chart(document.getElementById('chCpa'),{type:'bar',
+      data:{labels:D.cpa.labels,datasets:[bar(D.cpa.labels.map(function(l,i){return i===0?muted:s1;}),{label:'CPA',data:D.cpa.values})]},
+      options:base({plugins:{valueLabels:{enabled:true,text:function(v){return money(v);}},tooltip:{callbacks:{label:function(c){return ' CPA: '+money(c.raw);}}}},
+        scales:{y:{ticks:{callback:function(v){return '₺'+tl0.format(v);}}}}})}));
+
+    charts.push(new Chart(document.getElementById('chSiparis'),{type:'bar',
+      data:{labels:D.siparis.labels,datasets:[bar(D.siparis.labels.map(function(l,i){return i===0?muted:s1;}),{label:'Net sipariş',data:D.siparis.values})]},
+      options:base({plugins:{valueLabels:{enabled:true,text:function(v){return v+' adet';}},tooltip:{callbacks:{label:function(c){return ' Net sipariş: '+c.raw+' adet';}}}}})}));
+
+    charts.push(new Chart(document.getElementById('chCiro'),{type:'bar',
+      data:{labels:D.ciro.labels,datasets:[
+        bar(s2,{label:'Reklam yatırımı',data:D.ciro.harcama}),
+        bar(s1,{label:'Net ciro',data:D.ciro.ciro})]},
+      options:base({plugins:{legend:{display:true,position:'bottom'},
+        valueLabels:{enabled:true,only:1,text:function(v,i){return 'ROAS '+D.ciro.roas[i];}},
+        tooltip:{callbacks:{label:function(c){return ' '+c.dataset.label+': '+money(c.raw);},footer:function(items){return 'Net ROAS: '+D.ciro.roas[items[0].dataIndex];}}}},
+        scales:{y:{ticks:{callback:function(v){return '₺'+tl0.format(v);}}}}})}));
+
+    charts.push(new Chart(document.getElementById('chSepet'),{type:'bar',
+      data:{labels:D.sepet.labels,datasets:[bar(D.sepet.labels.map(function(l,i){return i===2?s1:muted;}),{label:'Ortalama sepet',data:D.sepet.values})]},
+      options:base({plugins:{valueLabels:{enabled:true,text:function(v){return money(v);}},tooltip:{callbacks:{label:function(c){return ' Ortalama sepet: '+money(c.raw);}}}},
+        scales:{y:{ticks:{callback:function(v){return '₺'+tl0.format(v);}}}}})}));
+
+    charts.push(new Chart(document.getElementById('chAttr'),{type:'bar',
+      data:{labels:D.attr.labels,datasets:[
+        bar(s2,{label:'Google Ads panel dönüşümü',data:D.attr.panel}),
+        bar(s1,{label:'E-ticaret net sipariş',data:D.attr.net})]},
+      options:base({plugins:{legend:{display:true,position:'bottom'},
+        valueLabels:{enabled:true,text:function(v){return tl.format(v);}},
+        tooltip:{callbacks:{footer:function(items){var i=items[0].dataIndex;return 'Panel / net oranı: '+tl.format(D.attr.panel[i]/D.attr.net[i])+' : 1';}}}}})}));
+  }
+
+  // Tema düğmesi
+  var btn=document.getElementById('themeBtn');
+  try{var saved=localStorage.getItem('tema'); if(saved){document.documentElement.setAttribute('data-theme',saved);}}catch(e){}
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.getAttribute('data-theme');
+    var isDark = cur ? cur==='dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = isDark ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme',next);
+    try{localStorage.setItem('tema',next);}catch(e){}
+    build();
+  });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',build);
+
+  build();
+})();
+</script>
+</body>
+</html>
