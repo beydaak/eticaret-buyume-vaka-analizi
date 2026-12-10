@@ -1,6 +1,6 @@
-﻿Dönem;Reklam Harcaması (₺);Sipariş (Adet);Ciro (₺);Ortalama Sepet (₺);Sipariş Başı Reklam Maliyeti (₺);ROAS (x)
-Ağustos 2026 (başlangıç);;5;12500,76;2500,15;;
-Eylül 2026;3000;33;64528,84;1955,42;90,91;21,51
-Ekim 2026;4560;29;59546,52;2053,33;157,24;13,06
-1–25 Kasım 2026;3650;11;32749,38;2977,22;331,82;8,97
-Toplam (Eylül – 25 Kasım);11210;73;156824,74;2148,28;153,56;13,99
+﻿Dönem;Sipariş (Adet);Ciro Endeksi (Ağustos = 100);Ortalama Sepet Endeksi (Ağustos = 100);Sipariş Başı Reklam Maliyeti (₺);Blended ROAS (x)
+Ağustos 2026 (başlangıç);5;100;100;;
+Eylül 2026;33;516;78;90,91;21,51
+Ekim 2026;29;476;82;157,24;13,06
+1–25 Kasım 2026;11;262;119;331,82;8,97
+Toplam (Eylül – 25 Kasım);73;;86;153,56;13,99
