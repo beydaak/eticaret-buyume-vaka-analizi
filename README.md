@@ -1,10 +1,10 @@
-# Lüks Dermokozmetik Markası: Yönetim Talebinden 14x ROAS'a 360° Büyüme Dönüşümü
+# Lüks Dermokozmetik Markası: Yönetim Talebinden 6,6 Kat Siparişe 360° Büyüme Dönüşümü
 
 **D2C E-Ticaret Büyüme, SEO/GEO ve Performans Pazarlama Vaka Analizi**
 
 > 🔗 **Canlı sunum:** [beydaak.github.io/eticaret-buyume-vaka-analizi](https://beydaak.github.io/eticaret-buyume-vaka-analizi/) &nbsp;|&nbsp; 📊 **Veri seti:** [`data/performans_verileri.csv`](data/performans_verileri.csv)
 
-> ⚠️ **Gizlilik notu:** Bu çalışmada ticari gizlilik ve KVKK gereği marka, şirket, ajans, rakip satıcı ve kişi adları anonimleştirilmiştir. Tüm finansal rakamlar gerçek panel ve e-ticaret verilerinden alınmıştır; ekran görüntüleri sansürlenerek paylaşılmıştır.
+> ⚠️ **Gizlilik notu:** Bu çalışmada ticari gizlilik ve KVKK gereği marka, şirket, ajans, rakip satıcı ve kişi adları anonimleştirilmiştir. Tüm rakamlar gerçek panel ve e-ticaret verilerinden alınmıştır; ciro tutarları paylaşılmamış, **Ağustos = 100** olacak şekilde endekslenmiştir. Ekran görüntüleri sansürlenerek paylaşılmıştır.
 
 ---
 
@@ -14,14 +14,12 @@ Satışları tıkanmış ve reklam maliyeti kontrolden çıkmış **Lüks Dermok
 
 | Metrik | Başlangıç | Sonuç | Değişim |
 |---|---|---|---|
-| Sipariş başı reklam maliyeti (Google Ads CPA) | ₺590,00 | **₺66,08** | **8,9 kat daha ucuz** |
-| Site dönüşüm oranı (reklam trafiği) | — | **%11,6** | |
-| Site siparişi | 5 adet (Ağustos) | **33 adet** (Eylül), 29 adet (Ekim) | **+%560** |
-| Toplam net ciro (Eylül – 25 Kasım) | | **₺156.824,74** | |
-| Toplam reklam yatırımı | | ₺11.210 | |
-| Genel net ROAS | | **13,99x** | |
-| Organik ortalama konum (son 28 gün) | 13,5 | **9,1** | 4,4 sıra yukarı |
-| Organik tıklama (son 3 ay) | 5 | **17** | **+%240** |
+| Sipariş başı reklam maliyeti (Google Ads CPA, Eylül–Ekim ort.) | ₺590 | **₺107** | **5,5 kat daha ucuz** (en iyi hafta ₺66) |
+| Reklam trafiği dönüşüm oranı (Eylül–Ekim) | — | **%10,3** | en iyi hafta %11,6 |
+| Site siparişi | 5 adet (Ağustos) | **33 adet** (Eylül), 29 adet (Ekim) | **6,6 kat** |
+| Aylık site cirosu | Ağustos = 100 | **516** (Eylül), 476 (Ekim) | **~5 kat** |
+| Blended ROAS / MER (Eylül – 25 Kasım) | | **13,99x** | toplam site cirosu / reklam yatırımı |
+| Organik ortalama konum (marka sorguları, son 28 gün) | 13,5 | **9,1** | ilk sayfaya giriş |
 
 <!-- EKRAN GÖRÜNTÜSÜ: Sunum sayfasının genel görünümü -->
 ![Canlı sunum sayfası önizlemesi](assets/ekran-goruntuleri/00-sunum-onizleme.png)
@@ -52,9 +50,7 @@ Talepten yalnızca 8 gün sonra, tüm başlıkları kapsayan 41 sayfalık analiz
 
 | Tespit | Veri |
 |---|---|
-| 2026 toplam satış (tüm kanallar, rapor tarihine kadar) | 212 adet / ₺528.484,50 |
-| Ortalama birim satış fiyatı | ₺2.492,85 |
-| Brüt marj | %38,5 |
+| 2026 toplam satış (tüm kanallar, rapor tarihine kadar) | 212 adet |
 | Satış yoğunlaşması | En çok satan 20 ürün, satışların %82'si |
 | Kanal dağılımı | Pazaryeri A %41,5 · **Kendi site %36** · Pazaryeri B %9,9 · Pazaryeri C %3 |
 | Eski reklam yapısı | Tekli ürün odaklı PMax, sipariş başı maliyet **₺590** |
@@ -64,7 +60,7 @@ Talepten yalnızca 8 gün sonra, tüm başlıkları kapsayan 41 sayfalık analiz
 *Gönderen: Dijital Büyüme Uzmanı → Alıcı: Üst Yönetim (rapor teslimi, Ağustos 2026). İsim, e-posta, marka, rakip ve bağlantılar gizlenmiştir.*
 
 ### Devraldığım Tablo (Ağustos 2026)
-- Kendi site kanalında aylık satış **5 adette** tıkanmıştı (₺12.500,76 ciro).
+- Kendi site kanalında aylık satış **5 adette** tıkanmıştı.
 - Tekli ürün reklamları dağınıktı; eski PMax yapısında sipariş başı maliyet **₺590** seviyesindeydi (194 tıklama, 3,49 dönüşüm).
 - Tekli ürünlerde büyük pazaryerlerindeki yetkili/yetkisiz satıcılarla fiyat savaşına girmek markayı zarara sokuyordu.
 
@@ -144,7 +140,7 @@ Kurumsal E-Ticaret Altyapısı (ERP/CMS) üzerinde marka sayfası için yeni şa
 
 | Organik metrik (marka sorguları) | Önce | Sonra | Değişim |
 |---|---|---|---|
-| Tıklama (3 aylık karşılaştırma) | 5 | 17 | +%240 |
+| Tıklama (3 aylık karşılaştırma) | 5 | 17 | +12 tıklama (küçük taban) |
 | Gösterim (3 aylık karşılaştırma) | 768 | 947 | +%23,3 |
 | Tıklama oranı (TO) | %0,7 | %1,8 | +1,1 puan |
 | Ortalama konum (son 28 gün) | 13,5 | 9,1 | 4,4 sıra yukarı, **ilk sayfaya giriş** |
@@ -175,15 +171,15 @@ Ajansa tek bir yazılı brifle kampanyanın tüm çerçevesini verdim:
 
 ## 3️⃣ Finansal Sonuçlar
 
-### Reklam verimliliği: ₺590'dan ₺66'ya
+### Reklam verimliliği: ₺590'dan ₺107'ye
 
 | Dönem | Tıklama | Dönüşüm | Maliyet | CPA |
 |---|---|---|---|---|
 | Eski PMax yapısı (tekli ürün) | 194 | 3,49 | ₺2.060 | **₺590,00** |
-| Yeni yapı, 24–30 Eylül 2026 (set odaklı) | 68 | 7,89 | ₺521 | **₺66,08** |
-| Yeni yapı, 1 Eylül – 1 Kasım 2026 | 660 | 67,87 | ₺7.240 | ₺107,00 |
+| Yeni yapı, 24–30 Eylül 2026 (en iyi hafta) | 68 | 7,89 | ₺521 | ₺66,08 |
+| **Yeni yapı, 1 Eylül – 1 Kasım 2026 (iki aylık ortalama)** | 660 | 67,87 | ₺7.240 | **₺107,00** |
 
-Eski kampanyada **tek bir siparişe** harcanan tutarla, yeni yapıda yaklaşık **8 lüks ürün / set siparişi** alınır hale geldi. Reklam trafiğinin sitedeki dönüşüm oranı **%11,6**'ya çıktı.
+Eski kampanyada **tek bir siparişe** harcanan tutarla, yeni yapıda iki aylık ortalamada **5'ten fazla**, en iyi haftada yaklaşık 9 lüks ürün / set siparişi alınır hale geldi. Reklam trafiğinin dönüşüm oranı iki aylık ortalamada **%10,3** (en iyi hafta %11,6) oldu.
 
 <!-- EKRAN GÖRÜNTÜSÜ: Google Ads eski kampanya vs. yeni kampanya (kampanya adı sansürlü) -->
 **Önce:** eski tekli ürün PMax kampanyası (194 tıklama, 3,49 dönüşüm, ₺590 CPA)
@@ -201,32 +197,31 @@ Eski kampanyada **tek bir siparişe** harcanan tutarla, yeni yapıda yaklaşık 
 
 ### Aylık e-ticaret sonuçları (kendi site kanalı)
 
-| Dönem | Reklam harcaması | Net sipariş | Net ciro | Ortalama sepet (AOV) | Net CPA | Net ROAS |
-|---|---|---|---|---|---|---|
-| Ağustos 2026 *(baz dönem)* | — | 5 | ₺12.500,76 | ₺2.500,15 | — | — |
-| Eylül 2026 *(set lansmanı)* | ₺3.000 | **33** | ₺64.528,84 | ₺1.955,42 | ₺90,91 | 21,51x |
-| Ekim 2026 *(tam ay optimizasyon)* | ₺4.560 | **29** | ₺59.546,52 | ₺2.053,33 | ₺157,24 | 13,06x |
-| 1–25 Kasım 2026 *(11.11 / Black Friday)* | ₺3.650 | 11 | ₺32.749,38 | **₺2.977,22** | ₺331,82 | 8,97x |
-| **Toplam (Eylül – 25 Kasım)** | **₺11.210** | **73** | **₺156.824,74** | ₺2.148,28 | **₺153,56** | **13,99x** |
+| Dönem | Net sipariş | Ciro endeksi (Ağu = 100) | Ortalama sepet endeksi (Ağu = 100) | Net CPA | Blended ROAS |
+|---|---|---|---|---|---|
+| Ağustos 2026 *(baz dönem)* | 5 | 100 | 100 | — | — |
+| Eylül 2026 *(set lansmanı)* | **33** | **516** | 78 | ₺90,91 | 21,51x |
+| Ekim 2026 *(tam ay optimizasyon)* | **29** | 476 | 82 | ₺157,24 | 13,06x |
+| 1–25 Kasım 2026 *(11.11 / Black Friday)* | 11 | 262 | **119** | ₺331,82 | 8,97x |
+| **Toplam (Eylül – 25 Kasım)** | **73** | | 86 | **₺153,56** | **13,99x** |
 
-*Eylül ve Ekim reklam harcamaları aylık bütçelerdir (₺3.000 ve ₺4.560). Google Ads paneli iki ay için toplam ₺7.240 gösterir; panel harcamasıyla iki ayın birlikte ROAS'ı 17,14x'tir. Sipariş ve ciro rakamları e-ticaret panelinin aylık ekran görüntülerinden alınmıştır.*
+*Ciro tutarları ticari gizlilik nedeniyle paylaşılmamış, Ağustos = 100 olacak şekilde endekslenmiştir. **Blended ROAS (MER)**, kendi site kanalının toplam cirosunun reklam yatırımına oranıdır; organik ve direkt satışları da içerir, yalnızca reklama atfedilmez. Google Ads paneli harcamasıyla Eylül–Ekim ROAS'ı 17,14x'tir. Sipariş ve ciro verileri e-ticaret panelinin aylık ekranlarından alınmıştır.*
 
 ### Büyük resim
 
 | KPI | Değer |
 |---|---|
-| Toplam reklam yatırımı | ₺11.210 |
 | Toplam net sipariş | 73 adet |
-| Toplam net ciro | ₺156.824,74 |
-| **Genel net ROAS** | **13,99x** |
+| Aylık site cirosu | Ağustos'a göre **~5 kat** (Eylül 516, Ekim 476; Ağustos = 100) |
+| **Blended ROAS (MER)** | **13,99x** |
 | Ortalama net CPA | ₺153,56 (eski yapıdaki ₺590'a göre **%74 daha düşük**) |
 | Site siparişi | Ağustos 5 → Eylül 33 (+%560) → Ekim 29 → 1–25 Kasım 11 |
-| Kasım ortalama sepet | ₺2.977,22 (Ekim'e göre **+%45**, Eylül'e göre +%52) |
+| Kasım ortalama sepet | Ekim'e göre **+%45**, Eylül'e göre +%52 |
 | Satışın kayması | Komisyonlu pazaryerinden komisyonsuz kendi site kanalına |
 
 <!-- EKRAN GÖRÜNTÜSÜ: E-ticaret paneli aylık satış ve ciro (diğer marka satırları sansürlü) -->
 ![E-ticaret paneli aylık satış](assets/ekran-goruntuleri/09-eticaret-satis.png)
-*E-ticaret paneli, Ağustos, Eylül ve Ekim 2026 aylık satış ekranlarından marka satırı. Marka adı ve diğer markaların satırları gizlenmiştir.*
+*E-ticaret paneli, Ağustos, Eylül ve Ekim 2026 aylık satış ekranlarından marka satırı. Marka adı, ciro ve sepet tutarları gizlenmiştir.*
 
 ---
 
@@ -249,7 +244,7 @@ Eylül–Ekim'de panel dönüşümü ile net sipariş neredeyse bire bir örtü�
 ### Önerilen ve raporlanan çözüm
 1. Dönüşüm hedeflerinin yalnızca kesinleşmiş **Satın Alma (Purchase)** adımına çekilmesi; mikro dönüşümlerin **İkincil (Secondary)** olarak izlenmesi.
 2. Sepet terk eden kullanıcılar için **SMS / e-posta geri kazanım otomasyonu**.
-3. Raporlamada panel dönüşümü yerine **e-ticaret paneli net siparişi ve net ROAS**'ın ana KPI olarak kullanılması.
+3. Raporlamada panel dönüşümü yerine **e-ticaret paneli net siparişi ve blended ROAS**'ın ana KPI olarak kullanılması.
 
 <!-- EKRAN GÖRÜNTÜSÜ: Google Ads dönüşüm hedefleri ayarı (Birincil / İkincil) -->
 <!-- ![Dönüşüm hedefleri ayarı](assets/ekran-goruntuleri/10-donusum-hedefleri.png) -->
